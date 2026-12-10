@@ -4,6 +4,14 @@
   "description": "Count every click and tap on a page, and how many landed on target. Zero dependencies, persists to localStorage.",
   "keywords": ["click", "tap", "counter", "click-counter", "gamification", "points", "dom", "vanilla"],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/g1eb/clicker-js.git"
+  },
+  "homepage": "https://github.com/g1eb/clicker-js#readme",
+  "bugs": {
+    "url": "https://github.com/g1eb/clicker-js/issues"
+  },
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.cjs",
@@ -13,8 +21,14 @@
   "jsdelivr": "./dist/index.global.js",
   "exports": {
     ".": {
-      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
-      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
     }
   },
   "files": ["dist"],
