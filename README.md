@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/clicker-js)](https://www.npmjs.com/package/clicker-js)
 [![license](https://img.shields.io/npm/l/clicker-js)](./LICENSE)
 
-[npm](https://www.npmjs.com/package/clicker-js) · [GitHub](https://github.com/g1eb/clicker-js) · [Issues](https://github.com/g1eb/clicker-js/issues)
+[Live demo](https://g1eb.github.io/clicker-js/) · [npm](https://www.npmjs.com/package/clicker-js) · [GitHub](https://github.com/g1eb/clicker-js) · [Issues](https://github.com/g1eb/clicker-js/issues)
 
 Count every click and tap a user makes on a page, and how many of them landed on target.
 
