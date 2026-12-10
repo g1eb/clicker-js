@@ -23,7 +23,7 @@ Or with a script tag, from [unpkg](https://unpkg.com/clicker-js) or [jsDelivr](h
 ```html
 <script src="https://unpkg.com/clicker-js"></script>
 <script>
-  const clicker = Clicker.createClicker({ targets: ".tile" });
+  const clicker = Clicker.createClicker({ targets: ".target" });
 </script>
 ```
 
@@ -33,12 +33,12 @@ Or with a script tag, from [unpkg](https://unpkg.com/clicker-js) or [jsDelivr](h
 import { createClicker } from "clicker-js";
 
 const clicker = createClicker({
-  targets: ".tile",        // clicks on or inside a .tile are hits
+  targets: ".target",      // clicks on or inside a .target are hits
   storageKey: "wikitown",  // one key per site or game
 });
 
 clicker.total;    // every click so far
-clicker.hits;     // clicks on a tile
+clicker.hits;     // clicks on a target
 clicker.misses;   // clicks on the header, buttons, background...
 clicker.accuracy; // hits / total
 
@@ -52,13 +52,13 @@ clicker.on("hit", ({ counts }) => {
 With no `targets` option, any element with a `data-clicker-target` attribute is a target. The attribute value names the group:
 
 ```html
-<div class="tile" data-clicker-target="tile">Paris</div>
+<div data-clicker-target="card">Paris</div>
 <button data-clicker-target="bonus">Daily bonus</button>
 ```
 
 ```js
 const clicker = createClicker();
-clicker.counts.byTarget; // { tile: 12, bonus: 1 }
+clicker.counts.byTarget; // { card: 12, bonus: 1 }
 ```
 
 ### Named groups in JS
@@ -66,7 +66,7 @@ clicker.counts.byTarget; // { tile: 12, bonus: 1 }
 ```js
 createClicker({
   targets: {
-    tile: ".tile",                                 // CSS selector
+    card: ".card",                                 // CSS selector
     map: document.getElementById("map"),           // a specific element
     rare: (el) => el.dataset.rarity === "rare",    // predicate, checked up the ancestor chain
   },
