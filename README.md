@@ -1,5 +1,10 @@
 # clicker-js
 
+[![npm](https://img.shields.io/npm/v/clicker-js)](https://www.npmjs.com/package/clicker-js)
+[![license](https://img.shields.io/npm/l/clicker-js)](./LICENSE)
+
+[npm](https://www.npmjs.com/package/clicker-js) · [GitHub](https://github.com/g1eb/clicker-js) · [Issues](https://github.com/g1eb/clicker-js/issues)
+
 Count every click and tap a user makes on a page, and how many of them landed on target.
 
 - One counter for the whole page: mouse clicks, touch taps and keyboard activation all count once.
@@ -13,10 +18,10 @@ Count every click and tap a user makes on a page, and how many of them landed on
 npm install clicker-js
 ```
 
-Or with a script tag:
+Or with a script tag, from [unpkg](https://unpkg.com/clicker-js) or [jsDelivr](https://cdn.jsdelivr.net/npm/clicker-js):
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/clicker-js"></script>
+<script src="https://unpkg.com/clicker-js"></script>
 <script>
   const clicker = Clicker.createClicker({ targets: ".tile" });
 </script>
