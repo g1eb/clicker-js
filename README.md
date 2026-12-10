@@ -75,6 +75,15 @@ createClicker({
 
 If a click matches several groups, the first one listed wins; a click is never more than one hit.
 
+## It only watches
+
+Clicker counts clicks; it never changes them.
+
+- It adds one `click` listener to the root and reads `event.target`. It never calls `preventDefault()`, `stopPropagation()` or `stopImmediatePropagation()`.
+- Every click continues to its element exactly as it would without Clicker: your handlers run, links navigate, forms submit.
+- It adds no listeners, attributes or styles to your targets, and does not touch the DOM at all.
+- If one of your `on(...)` callbacks throws, the error is reported after the click has finished, so the page's own handlers still run.
+
 ## API
 
 `createClicker(options?)` returns a clicker.
